@@ -44,9 +44,9 @@ export function SiteHeader() {
 
       <div className="flex shrink-0 items-center gap-1.5 sm:gap-2 lg:gap-3">
         <CartLink />
-        <UserIcon className="size-6 text-navy sm:size-7 lg:size-6" />
+        <UserIcon className="size-6 text-navy sm:size-7" />
         {/* The desktop mockup shows a signed-in user, the mobile one a login button. */}
-        <span className="hidden rounded-md border border-ink bg-navy px-2 py-px text-sm font-medium text-cream lg:inline">
+        <span className="hidden rounded-md border border-ink bg-navy px-2.5 py-0.5 text-base leading-5 font-medium text-cream lg:inline">
          A. Elgun
         </span>
         <a href="#"  className="rounded-md border border-ink bg-navy px-1.5 py-0.5 text-xs font-medium whitespace-nowrap text-cream hover:bg-navy-dark sm:px-2 sm:text-sm lg:hidden"   >
